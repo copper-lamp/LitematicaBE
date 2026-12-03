@@ -5,7 +5,7 @@ version = "4.0.0"
 [info]
 name = "LitematicaBE"
 description = "Minecraft Bedrock 服务端投影插件：Litematica 投影以客户端假方块显示，世界零污染。"
-tags = ["minecraft-bedrock", "levilamina", "litematica", "projection", "schematic", "fake-block"]
+tags = ["minecraft-bedrock", "levilamina", "litematica", "projection", "schematic", "fake-block", "utility"]
 logo = "https://raw.githubusercontent.com/Shisizhou0706/LitematicaBE/main/resources/pack_icon.png"
 
 # 只有服务端变体：投影是服务端能力，客户端侧不需要任何产物。
